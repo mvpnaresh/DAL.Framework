@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFrameworks>net8.0</TargetFrameworks>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<PackageId>Lytx.Safety.DAL.RDBMS</PackageId>
+		<Company>Lytx</Company>
+		<AssemblyVersion>800.0.0</AssemblyVersion>
+		<GenerateDocumentationFile>True</GenerateDocumentationFile>
+		<GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+		<RepositoryUrl></RepositoryUrl>
+		<Version>$(AssemblyVersion)</Version>
+		<TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+		<WarningsNotAsErrors>612,618</WarningsNotAsErrors>
+		<NoWarn>1701;1702;1591</NoWarn>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.3" />
+		<PackageReference Include="Tina.NetCore" Version="800.*" />
+	</ItemGroup>
+</Project>

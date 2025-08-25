@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.*" />
+		<PackageReference Include="Moq" Version="4.*" />
+		<PackageReference Include="NUnit" Version="3.*" />
+		<PackageReference Include="NUnit3TestAdapter" Version="4.*" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\Lytx.Safety.DAL.RDBMS\Lytx.Safety.DAL.RDBMS.csproj" />
+	</ItemGroup>
+
+</Project>
